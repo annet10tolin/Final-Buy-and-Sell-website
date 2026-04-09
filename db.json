@@ -1,0 +1,334 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "password123",
+      "name": "Super Admin",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "student",
+      "password": "password123",
+      "name": "Sample Student",
+      "role": "user"
+    },
+    {
+      "id": "1775723651397",
+      "username": "testuser123",
+      "email": "test@kju.edu",
+      "password": "$2b$10$3RC3eOaaken7HF7rmROcH.Oqa9B0PZJowKg9ZadRW6ychg0yeOmCC",
+      "name": "Test Student",
+      "phone": "9876543210",
+      "role": "user",
+      "createdAt": "2026-04-09T08:34:11.397Z"
+    },
+    {
+      "id": "1775724310154",
+      "username": "johndoe2024",
+      "email": "johndoe@kju.edu",
+      "password": "$2b$10$ynb6NrFX5rMl5QoiokltAeOvTXXjN9wKQ1ijIzrwoAdS3CHB1SHk.",
+      "name": "John Doe",
+      "phone": "9988776655",
+      "role": "user",
+      "createdAt": "2026-04-09T08:45:10.154Z"
+    },
+    {
+      "id": "1775724416605",
+      "username": "testuser_1775724415897",
+      "email": "testuser_1775724415897@kju.edu",
+      "password": "$2b$10$g5YP1ekpV3pTK9OCc3ERkeEomalQAax/9RqEXBi3f0lFSaq4pagly",
+      "name": "Test Student",
+      "phone": "9876543210",
+      "role": "user",
+      "createdAt": "2026-04-09T08:46:56.605Z"
+    },
+    {
+      "id": "1775724493027",
+      "username": "testuser_1775724492284",
+      "email": "testuser_1775724492284@kju.edu",
+      "password": "$2b$10$3/TFNC/Mtrkm2VR8AfK0sOXwKFVahjD2520RGNw8Y3FtDeP288PHq",
+      "name": "Test Student",
+      "phone": "9876543210",
+      "role": "user",
+      "createdAt": "2026-04-09T08:48:13.027Z"
+    },
+    {
+      "id": "1775724574606",
+      "username": "rajesh_kumar",
+      "email": "rajesh@kju.edu",
+      "password": "$2b$10$o.8Y13OPwQZV77xjcCUH3unL4BvG/nx5JrSgtQRWyCiENL3XD5Xou",
+      "name": "Rajesh Kumar",
+      "phone": "9876543210",
+      "role": "user",
+      "createdAt": "2026-04-09T08:49:34.606Z"
+    },
+    {
+      "id": "1775724574725",
+      "username": "priya_singh",
+      "email": "priya@kju.edu",
+      "password": "$2b$10$z2qAU7u5eqiisRci1zALr.8j7PLpd8AoQZNIGmXw7FCQAEnZEc0bK",
+      "name": "Priya Singh",
+      "phone": "9765432109",
+      "role": "user",
+      "createdAt": "2026-04-09T08:49:34.725Z"
+    },
+    {
+      "id": "1775724902165",
+      "username": "testuser_1775724901433",
+      "email": "testuser_1775724901433@kju.edu",
+      "password": "$2b$10$2CNRXxTxd3ihS0X/b3unu.3qcN7CSILeKfjxlb0yI4/xc3aQoa0qO",
+      "name": "Test Student",
+      "phone": "9876543210",
+      "role": "user",
+      "createdAt": "2026-04-09T08:55:02.165Z"
+    },
+    {
+      "id": "1775725682285",
+      "username": "ezra@kju.edu",
+      "email": "ezra@kju.edu",
+      "password": "$2b$10$IfgCpRLQW9YijoB2alqZqeKgvRWAJf05xoDR34O5rmy3N3qZ/pXO6",
+      "name": "Ezra",
+      "phone": "9740322090",
+      "role": "user",
+      "createdAt": "2026-04-09T09:08:02.285Z"
+    },
+    {
+      "id": "1775726273461",
+      "username": "Annet_123",
+      "email": "Annet@kristu.edu",
+      "password": "$2b$10$HU3F9CT/vT36boTOQ4Ue3OAef6tyww0f9gnYGiTcpXh4cs1GMmXTq",
+      "name": "Annet",
+      "phone": "123456789",
+      "role": "user",
+      "createdAt": "2026-04-09T09:17:53.462Z"
+    },
+    {
+      "id": "1775726927478",
+      "username": "Ann_123",
+      "email": "annet10@kristu.edu",
+      "password": "$2b$10$E29KTFnztCd6ePEZWFcmTuhZNGUBfsJhFhI3UAhNw3x75lIULYBMK",
+      "name": "ANNET",
+      "phone": "8590304361",
+      "role": "user",
+      "createdAt": "2026-04-09T09:28:47.478Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Apex Trail 29 Mountain Bike",
+      "price": 12500,
+      "category": "cycles",
+      "image": "Project/Cycles/26t-white-downtown-hybrid-cycle-9953852.jpg",
+      "seller": "Aryan Sharma",
+      "condition": "Excellent",
+      "description": "Nearly new mountain bike, perfect for campus commutes and weekend trails. Recently serviced with new brake pads.",
+      "whatsapp": "919876543210",
+      "location": "Block B, Hostel 4"
+    },
+    {
+      "id": 2,
+      "title": "Hybrid City Cycle - Red",
+      "price": 8500,
+      "category": "cycles",
+      "image": "Project/Cycles/red-cycle-for-men_600x.webp",
+      "seller": "Priya Kumar",
+      "condition": "Good",
+      "description": "Lightweight hybrid cycle for daily commuting. Smooth gear system with disc brakes. Perfect for campus rides.",
+      "whatsapp": "919234567890",
+      "location": "Block C, Room 305"
+    },
+    {
+      "id": 3,
+      "title": "Budget Commute Cycle",
+      "price": 4500,
+      "category": "cycles",
+      "image": "Project/Cycles/download.jpg",
+      "seller": "Rohan Patel",
+      "condition": "Fair",
+      "description": "Single speed reliable cycle for daily use. Some wear and tear but fully functional. Great for budget-conscious riders.",
+      "whatsapp": "919345678901",
+      "location": "Hostel 2, Block A"
+    },
+    {
+      "id": 4,
+      "title": "Premium Road Bike - Black",
+      "price": 18000,
+      "category": "cycles",
+      "image": "Project/Cycles/61VlCupA3+L._AC_UF894,1000_QL80_.jpg",
+      "seller": "Vikram Singh",
+      "condition": "Mint",
+      "description": "High-speed road bike with lightweight aluminum frame. Shimano gears, never used for heavy riding.",
+      "whatsapp": "919456789012",
+      "location": "Tech Block, Room 101"
+    },
+    {
+      "id": 5,
+      "title": "Ladies Mountain Cycle",
+      "price": 9500,
+      "category": "cycles",
+      "image": "Project/Cycles/download-1.jpg",
+      "seller": "Neha Gupta",
+      "condition": "Excellent",
+      "description": "Purpose-built ladies mountain bike with comfortable seat and easy-to-use controls. Rarely ridden.",
+      "whatsapp": "919567890123",
+      "location": "Girl's Hostel, Block 1"
+    },
+    {
+      "id": 6,
+      "title": "BMX Stunt Cycle",
+      "price": 6000,
+      "category": "cycles",
+      "image": "Project/Cycles/download-2.jpg",
+      "seller": "Ankur Verma",
+      "condition": "Good",
+      "description": "Perfect for tricks and stunts. Strong frame, responsive control. Some cosmetic scratches but mechanically sound.",
+      "whatsapp": "919678901234",
+      "location": "Sports Complex"
+    },
+    {
+      "id": 7,
+      "title": "Folding Portable Cycle",
+      "price": 5500,
+      "category": "cycles",
+      "image": "Project/Cycles/download-3.jpg",
+      "seller": "Sneha Roy",
+      "condition": "Like New",
+      "description": "Compact folding cycle - great for storage in hostels. Lightweight and easy to carry.",
+      "whatsapp": "919789012345",
+      "location": "Block D, Room 210"
+    },
+    {
+      "id": 8,
+      "title": "Electric Cycle Conversion Kit",
+      "price": 15000,
+      "category": "cycles",
+      "image": "Project/Cycles/download-4.jpg",
+      "seller": "Harsh Agarwal",
+      "condition": "New",
+      "description": "Retrofit your existing cycle with electric motor. Motor controller, battery, and installation guide included.",
+      "whatsapp": "919890123456",
+      "location": "Engineering Block"
+    },
+    {
+      "id": 9,
+      "title": "iPhone 13 - 128GB (Blue)",
+      "price": 42000,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/download.jpg",
+      "seller": "Reema Sen",
+      "condition": "Good",
+      "description": "Well maintained iPhone 13. Screen is flawless, minor scratches on corners. Includes original box and cable.",
+      "whatsapp": "918765432109",
+      "location": "Campus Main Gate"
+    },
+    {
+      "id": 10,
+      "title": "MacBook Pro 13\" (2021) - Space Gray",
+      "price": 85000,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/images-1.jpg",
+      "seller": "Akshay Verma",
+      "condition": "Like New",
+      "description": "MacBook Pro with M1 chip. Barely used, all accessories included. Amazing performance for programming and design.",
+      "whatsapp": "919012345678",
+      "location": "Tech Block"
+    },
+    {
+      "id": 11,
+      "title": "OnePlus 11 Pro - Green",
+      "price": 38000,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/images-2.jpg",
+      "seller": "Naveen Reddy",
+      "condition": "Good",
+      "description": "OnePlus flagship with 120Hz display. Fast charging and smooth performance. Some minor cosmetic wear.",
+      "whatsapp": "919123456789",
+      "location": "Block E, Room 102"
+    },
+    {
+      "id": 12,
+      "title": "iPad Air (2022) - Silver",
+      "price": 35000,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/images-3.jpg",
+      "seller": "Sandhya Kapoor",
+      "condition": "Excellent",
+      "description": "iPad Air with M1 chip. Great for notes and media. Screen in perfect condition with original box.",
+      "whatsapp": "919234567891",
+      "location": "Library"
+    },
+    {
+      "id": 13,
+      "title": "Noise-Cancelling Headphones - Premium",
+      "price": 8500,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/images-4.jpg",
+      "seller": "Rahul Nair",
+      "condition": "Excellent",
+      "description": "Premium noise-cancelling headphones with 30-hour battery. Perfect for online classes and music.",
+      "whatsapp": "919345678902",
+      "location": "Hostel 1"
+    },
+    {
+      "id": 14,
+      "title": "DJI Mini 3 Drone",
+      "price": 28000,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/download-1.jpg",
+      "seller": "Arjun Rao",
+      "condition": "New",
+      "description": "Compact 4K drone with 30-minute flight time. Includes all accessories and batteries.",
+      "whatsapp": "919456789013",
+      "location": "Sports Ground"
+    },
+    {
+      "id": 15,
+      "title": "Gaming PC Setup - RGB LED Keyboard",
+      "price": 3500,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/download-2.jpg",
+      "seller": "Dev Patel",
+      "condition": "Like New",
+      "description": "Mechanical RGB keyboard with programmable keys. Perfect for gaming and typing.",
+      "whatsapp": "919567890124",
+      "location": "Tech Block, Room 305"
+    },
+    {
+      "id": 16,
+      "title": "Wireless Mouse - Logitech",
+      "price": 2200,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/download-3.jpg",
+      "seller": "Aditi Singh",
+      "condition": "Good",
+      "description": "Reliable wireless mouse, great accuracy and comfort. Works with any device.",
+      "whatsapp": "919678901235",
+      "location": "Hostel 3"
+    },
+    {
+      "id": 17,
+      "title": "Portable SSD 1TB External Storage",
+      "price": 6500,
+      "category": "tech",
+      "image": "Project/Tech & Gadgets/images.jpg",
+      "seller": "Vishal Nair",
+      "condition": "Excellent",
+      "description": "Fast external hard drive for backup and file transfer. USB-C connectivity, plug and play.",
+      "whatsapp": "919234567890",
+      "location": "Hostel 1"
+    }
+  ],
+  "messages": [],
+  "reports": [
+    {
+      "id": 1,
+      "product": "iPhone 13 - 128GB",
+      "reason": "Price mismatch in description",
+      "reporter": "Rahul V.",
+      "status": "Open"
+    }
+  ]
+}

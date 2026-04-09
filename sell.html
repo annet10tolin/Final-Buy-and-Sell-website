@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="List your item on Kristu Jayanti Marketplace.">
+  <title>Sell Product | Kristu Jayanti Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="sell.css">
+</head>
+
+<body>
+  <div class="top-bar">LIST YOUR ITEM • KRISTU JAYANTI MARKETPLACE</div>
+
+  <header class="sell-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">Kristu Jayanti Marketplace</a>
+      <nav class="sell-nav">
+        <a href="index.html">Home</a>
+        <a href="admin.html">Admin</a>
+        <a href="#" class="login-chip">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container sell-layout">
+    <section class="hero-card">
+      <h1>Start Selling Your Item</h1>
+      <p>Create a polished listing in minutes. Your product goes live instantly on the marketplace homepage.</p>
+    </section>
+
+    <section class="grid-two">
+      <article class="panel form-panel">
+        <div class="panel-head">
+          <h2>List Your Item</h2>
+          <p>All fields marked * are required</p>
+        </div>
+
+        <form id="sell-form" novalidate>
+          <div class="field-grid">
+            <label>
+              Product Title *
+              <input id="title" name="title" type="text" placeholder="e.g., Logitech Mechanical Keyboard">
+              <small class="error" data-error-for="title"></small>
+            </label>
+
+            <label>
+              Category *
+              <select id="category" name="category">
+                <option value="">Select category</option>
+                <option value="cycles">Cycles</option>
+                <option value="tech">Tech & Gadgets</option>
+                <option value="books">Books</option>
+                <option value="rooms">Rooms</option>
+                <option value="furniture">Furniture</option>
+                <option value="clothing">Clothing</option>
+                <option value="instruments">Instruments</option>
+              </select>
+              <small class="error" data-error-for="category"></small>
+            </label>
+
+            <label>
+              Price (INR) *
+              <input id="price" name="price" type="number" min="1" step="1" placeholder="e.g., 4500">
+              <small class="error" data-error-for="price"></small>
+            </label>
+
+            <label>
+              Seller Name *
+              <input id="seller" name="seller" type="text" placeholder="e.g., Rahul Sharma">
+              <small class="error" data-error-for="seller"></small>
+            </label>
+
+            <label>
+              WhatsApp Number *
+              <input id="whatsapp" name="whatsapp" type="tel" placeholder="e.g., 919876543210">
+              <small class="error" data-error-for="whatsapp"></small>
+            </label>
+
+            <label>
+              Condition *
+              <select id="condition" name="condition">
+                <option value="">Select condition</option>
+                <option value="New">New</option>
+                <option value="Like New">Like New</option>
+                <option value="Good">Good</option>
+                <option value="Fair">Fair</option>
+                <option value="Used">Used</option>
+              </select>
+              <small class="error" data-error-for="condition"></small>
+            </label>
+
+            <label class="full-width">
+              Product Description *
+              <textarea id="description" name="description" rows="4"
+                placeholder="Add key details, usage, reason for selling, included accessories..."></textarea>
+              <small class="error" data-error-for="description"></small>
+            </label>
+
+            <label>
+              Hostel / Campus Location (optional)
+              <input id="location" name="location" type="text" placeholder="e.g., Block B, Hostel 4">
+            </label>
+
+            <label>
+              Main Product Image *
+              <input id="main-image" name="mainImage" type="file" accept="image/*">
+              <small class="error" data-error-for="mainImage"></small>
+            </label>
+
+            <label class="full-width">
+              Additional Images (optional)
+              <input id="extra-images" name="extraImages" type="file" accept="image/*" multiple>
+            </label>
+          </div>
+
+          <div id="upload-preview" class="upload-preview"></div>
+
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Publish Listing</button>
+            <button class="btn-secondary" id="reset-form" type="button">Reset Form</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="panel preview-panel">
+        <div class="panel-head">
+          <h2>Preview Listing</h2>
+          <p>Updates live as you type</p>
+        </div>
+        <div id="listing-preview" class="listing-preview"></div>
+      </article>
+    </section>
+
+    <section class="panel my-listings-panel">
+      <div class="panel-head">
+        <h2>My Listings</h2>
+        <p>Edit, delete, or mark your items as sold</p>
+      </div>
+      <div id="my-listings" class="my-listings-grid"></div>
+    </section>
+  </main>
+
+  <div id="success-modal" class="success-modal" aria-hidden="true">
+    <div class="success-content">
+      <i data-lucide="check-circle-2"></i>
+      <h3>Your item has been listed successfully</h3>
+      <p>Your product is now live on Kristu Jayanti Marketplace.</p>
+      <button id="success-close" class="btn-primary" type="button">Continue</button>
+    </div>
+  </div>
+
+  <script src="sell.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>

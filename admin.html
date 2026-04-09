@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin dashboard for Kristu Jayanti Marketplace prototype.">
+    <title>Admin Dashboard | Kristu Jayanti Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div class="top-bar">ADMIN CONSOLE • KRISTU JAYANTI MARKETPLACE</div>
+
+    <header class="admin-header">
+        <div class="container admin-header-inner">
+            <div>
+                <h1>Marketplace Master Controls</h1>
+                <p>Frontend-only admin panel with live prototype controls and sample data.</p>
+            </div>
+            <div class="admin-header-actions">
+                <a class="btn-link" href="index.html">Back to Marketplace</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container admin-main">
+        <section class="stats-grid" id="stats-grid"></section>
+
+        <section class="panel-grid">
+            <article class="panel">
+                <div class="panel-head">
+                    <h2>Master Switches</h2>
+                    <span>Website controls</span>
+                </div>
+                <div class="switch-list" id="switch-list"></div>
+            </article>
+
+            <article class="panel">
+                <div class="panel-head">
+                    <h2>Category Health</h2>
+                    <span>Listings and moderation queue</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Live Listings</th>
+                                <th>Pending Approval</th>
+                            </tr>
+                        </thead>
+                        <tbody id="category-health-body"></tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <section class="panel-grid">
+            <article class="panel">
+                <div class="panel-head">
+                    <h2>Recent Product Reports</h2>
+                    <span>Sample moderation feed</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Reason</th>
+                                <th>Reporter</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reports-body"></tbody>
+                    </table>
+                </div>
+            </article>
+
+            <article class="panel">
+                <div class="panel-head">
+                    <h2>Top Sellers</h2>
+                    <span>Trust score view</span>
+                </div>
+                <ul class="seller-list" id="seller-list"></ul>
+            </article>
+        </section>
+
+        <section class="panel-grid">
+            <article class="panel full-width">
+                <div class="panel-head">
+                    <h2>Product Management</h2>
+                    <span>View and delete product listings</span>
+                </div>
+                <div class="product-controls">
+                    <input type="text" id="product-search" placeholder="Search products by title or category..." class="search-input">
+                    <select id="product-filter" class="filter-select">
+                        <option value="">All Categories</option>
+                        <option value="cycles">Cycles</option>
+                        <option value="tech">Tech & Gadgets</option>
+                        <option value="furniture">Furniture</option>
+                        <option value="instruments">Instruments</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="rooms">Rooms</option>
+                        <option value="books">Books</option>
+                    </select>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Product Title</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Seller</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-body"></tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
